@@ -1,6 +1,6 @@
 {
   "dealership": "Gustafson S Kia",
-  "generated_at": "2026-12-10T04:47:20",
+  "generated_at": "2026-12-10T04:58:27",
   "vehicle_count": 60,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
@@ -283,6 +283,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "New 2026 Kia K4 EXin Prince George",
+      "vin": "3KPFU4DE8TE408866",
+      "url": "https://willyml1979-dotcom.github.io/gustafson-s-kia-mirror/new/b9fee1fc45ce.html",
+      "year": 2026,
+      "make": "Kia",
+      "model": "K4",
+      "condition": "new",
+      "price": 29380.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "New 2026 Kia Seltos EXin Prince George",
       "vin": "KNDEUCAA4T7885527",
       "url": "https://willyml1979-dotcom.github.io/gustafson-s-kia-mirror/new/7d978aba3ca0.html",
@@ -368,17 +379,6 @@
       "model": "Sportage",
       "condition": "new",
       "price": 39695.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "New 2026 Kia Sportage LXin Prince George",
-      "vin": "KNDPUCDF9T7491358",
-      "url": "https://willyml1979-dotcom.github.io/gustafson-s-kia-mirror/new/39df6186afb7.html",
-      "year": 2026,
-      "make": "Kia",
-      "model": "Sportage",
-      "condition": "new",
-      "price": 35895.0,
       "price_currency": "CAD"
     },
     {
@@ -470,28 +470,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "New 2026 Kia Sportage Ex Premiumin Prince George",
-      "vin": "KNDPVCDF9T7521875",
-      "url": "https://willyml1979-dotcom.github.io/gustafson-s-kia-mirror/new/3f93872d3e70.html",
-      "year": 2026,
-      "make": "Kia",
-      "model": "Sportage",
-      "condition": "new",
-      "price": 43480.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "New 2026 Kia Sportage Ex Premiumin Prince George",
-      "vin": "KNDPVCDF9T7525554",
-      "url": "https://willyml1979-dotcom.github.io/gustafson-s-kia-mirror/new/615f4a77bfa4.html",
-      "year": 2026,
-      "make": "Kia",
-      "model": "Sportage",
-      "condition": "new",
-      "price": 43730.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "New 2026 Kia Sportage X-Linein Prince George",
       "vin": "KNDPUCDF2T7512566",
       "url": "https://willyml1979-dotcom.github.io/gustafson-s-kia-mirror/new/5019e50a1e98.html",
@@ -500,17 +478,6 @@
       "model": "Sportage",
       "condition": "new",
       "price": 39730.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "New 2026 Kia Sportage Ex Premiumin Prince George",
-      "vin": "KNDPVCDF1T7530635",
-      "url": "https://willyml1979-dotcom.github.io/gustafson-s-kia-mirror/new/150bf60a48d3.html",
-      "year": 2026,
-      "make": "Kia",
-      "model": "Sportage",
-      "condition": "new",
-      "price": 43480.0,
       "price_currency": "CAD"
     },
     {
@@ -580,17 +547,6 @@
     },
     {
       "name": "New 2027 Kia Seltos Ex Premiumin Prince George",
-      "vin": "KNDECCD31V5023588",
-      "url": "https://willyml1979-dotcom.github.io/gustafson-s-kia-mirror/new/e777c07c3430.html",
-      "year": 2027,
-      "make": "Kia",
-      "model": "Seltos",
-      "condition": "new",
-      "price": 39280.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "New 2027 Kia Seltos Ex Premiumin Prince George",
       "vin": "KNDECCD36V5016457",
       "url": "https://willyml1979-dotcom.github.io/gustafson-s-kia-mirror/new/229a413e683d.html",
       "year": 2027,
@@ -598,17 +554,6 @@
       "model": "Seltos",
       "condition": "new",
       "price": 39280.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "New 2027 Kia Seltos X-Linein Prince George",
-      "vin": "KNDEECD72V7055970",
-      "url": "https://willyml1979-dotcom.github.io/gustafson-s-kia-mirror/new/9c24000efbcc.html",
-      "year": 2027,
-      "make": "Kia",
-      "model": "Seltos",
-      "condition": "new",
-      "price": 41530.0,
       "price_currency": "CAD"
     },
     {
@@ -623,14 +568,69 @@
       "price_currency": "CAD"
     },
     {
-      "name": "New 2027 Kia Sportage HEV EXin Prince George",
-      "vin": "KNDPVDDG4V7470089",
-      "url": "https://willyml1979-dotcom.github.io/gustafson-s-kia-mirror/new/77606e6327e2.html",
+      "name": "New 2027 Kia Seltos Ex Premiumin Prince George",
+      "vin": "KNDECCD30V5055643",
+      "url": "https://willyml1979-dotcom.github.io/gustafson-s-kia-mirror/new/360921853937.html",
       "year": 2027,
       "make": "Kia",
-      "model": "Sportage HEV",
+      "model": "Seltos",
       "condition": "new",
-      "price": 44180.0,
+      "price": 39280.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2027 Kia Seltos LXin Prince George",
+      "vin": "KNDEBCD36V7086001",
+      "url": "https://willyml1979-dotcom.github.io/gustafson-s-kia-mirror/new/e483b513854a.html",
+      "year": 2027,
+      "make": "Kia",
+      "model": "Seltos",
+      "condition": "new",
+      "price": 32880.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2027 Kia Seltos EXin Prince George",
+      "vin": "KNDECCD3XV5062258",
+      "url": "https://willyml1979-dotcom.github.io/gustafson-s-kia-mirror/new/7555bd34d471.html",
+      "year": 2027,
+      "make": "Kia",
+      "model": "Seltos",
+      "condition": "new",
+      "price": 35980.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2027 Kia Seltos Ex Premiumin Prince George",
+      "vin": "KNDECCD39V5057715",
+      "url": "https://willyml1979-dotcom.github.io/gustafson-s-kia-mirror/new/11b1778706e4.html",
+      "year": 2027,
+      "make": "Kia",
+      "model": "Seltos",
+      "condition": "new",
+      "price": 39280.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2027 Kia Seltos EXin Prince George",
+      "vin": "KNDECCD35V5064984",
+      "url": "https://willyml1979-dotcom.github.io/gustafson-s-kia-mirror/new/b0981b503bc9.html",
+      "year": 2027,
+      "make": "Kia",
+      "model": "Seltos",
+      "condition": "new",
+      "price": 35980.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2027 Kia Sportage LXin Prince George",
+      "vin": "KNDPUCDF8V7558857",
+      "url": "https://willyml1979-dotcom.github.io/gustafson-s-kia-mirror/new/c69c1714b204.html",
+      "year": 2027,
+      "make": "Kia",
+      "model": "Sportage",
+      "condition": "new",
+      "price": 36880.0,
       "price_currency": "CAD"
     }
   ]
