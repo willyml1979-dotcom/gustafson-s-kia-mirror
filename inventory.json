@@ -1,10 +1,18 @@
 {
   "dealership": "Gustafson S Kia",
-  "generated_at": "2026-11-18T15:59:44",
-  "vehicle_count": 56,
+  "generated_at": "2026-12-10T04:47:20",
+  "vehicle_count": 60,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
+    {
+      "name": "Kia Soul 2018 for salein Prince George",
+      "vin": "KNDJP3A50J7519067",
+      "url": "https://willyml1979-dotcom.github.io/gustafson-s-kia-mirror/used/cd31507ebf7a.html",
+      "condition": "used",
+      "price": 12995.0,
+      "price_currency": "CAD"
+    },
     {
       "name": "Kia Sorento 2019 for salein Prince George",
       "vin": "5XYPHDA54KG438266",
@@ -51,6 +59,25 @@
       "url": "https://willyml1979-dotcom.github.io/gustafson-s-kia-mirror/used/ff268a6e4ea5.html",
       "condition": "used",
       "price": 24995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Kia Sorento 2024 for salein Prince George",
+      "vin": "5XYRKDJF5RG275771",
+      "url": "https://willyml1979-dotcom.github.io/gustafson-s-kia-mirror/used/1bad45877775.html",
+      "condition": "used",
+      "price": 35995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2018 Kia Soul EX+ Autoin Prince George",
+      "vin": "KNDJP3A50J7519067",
+      "url": "https://willyml1979-dotcom.github.io/gustafson-s-kia-mirror/used/3c69fcaed148.html",
+      "year": 2018,
+      "make": "Kia",
+      "model": "Soul",
+      "condition": "used",
+      "price": 12995.0,
       "price_currency": "CAD"
     },
     {
@@ -117,6 +144,17 @@
       "model": "Qashqai",
       "condition": "used",
       "price": 24995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024 Kia Sorento X-Line Limited AWD w/Black Interiorin Prince George",
+      "vin": "5XYRKDJF5RG275771",
+      "url": "https://willyml1979-dotcom.github.io/gustafson-s-kia-mirror/used/696c12877d50.html",
+      "year": 2024,
+      "make": "Kia",
+      "model": "Sorento",
+      "condition": "used",
+      "price": 35995.0,
       "price_currency": "CAD"
     },
     {
