@@ -1,7 +1,7 @@
 {
   "dealership": "Gustafson S Kia",
-  "generated_at": "2026-12-10T04:58:27",
-  "vehicle_count": 60,
+  "generated_at": "2026-12-11T01:36:41",
+  "vehicle_count": 59,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -11,14 +11,6 @@
       "url": "https://willyml1979-dotcom.github.io/gustafson-s-kia-mirror/used/cd31507ebf7a.html",
       "condition": "used",
       "price": 12995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Kia Sorento 2019 for salein Prince George",
-      "vin": "5XYPHDA54KG438266",
-      "url": "https://willyml1979-dotcom.github.io/gustafson-s-kia-mirror/used/68274b1aad8c.html",
-      "condition": "used",
-      "price": 15995.0,
       "price_currency": "CAD"
     },
     {
